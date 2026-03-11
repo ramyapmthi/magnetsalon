@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Coloring | Magnet Salon</title>
+    <meta name="description"
+        content="Vibrant hair colors, highlights, and balayage tailored to your personality at Magnet Salon.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../styles.css">
+    
+    <style>
+        .service-page-hero { position: relative; padding: 150px 0 100px; background-color: var(--primary); color: var(--white); text-align: center; }
+        .service-page-hero-bg { position: absolute; inset: 0; z-index: 0; opacity: 0.4; }
+        .service-page-hero-bg img { width: 100%; height: 100%; object-fit: cover; }
+        .service-page-hero .container { position: relative; z-index: 1; }
+        .service-detail-section { padding: 80px 0; }
+        .service-benefits ul { list-style: none; }
+        .service-benefits li { position: relative; padding-left: 30px; margin-bottom: 15px; font-size: 1.1rem; }
+        .service-benefits li::before { content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; top: 2px; color: var(--accent); }
+        .pricing-box { background-color: var(--secondary); padding: 40px; border-radius: 8px; margin-top: 40px; }
+        .price-list { margin-top: 20px; }
+        .price-item { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px dashed #ccc; }
+        .price-item:last-child { border-bottom: none; }
+        .price-item h4 { margin: 0; color: var(--primary); font-family: var(--font-body); }
+        .price-item span { font-weight: bold; color: var(--accent); font-size: 1.1rem; }
+        .service-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 50px; }
+        .service-gallery img { width: 100%; height: 250px; object-fit: cover; border-radius: 8px; transition: var(--transition); }
+        .service-gallery img:hover { transform: scale(1.05); box-shadow: var(--shadow); }
+    </style>
+</head>
+
+<body>
+    <header class="header" id="header" style="background-color: var(--primary);">
+        <div class="container header-container">
+            <a href="../index.html" class="logo">MAGNET<span>.</span></a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="../index.html#about" class="nav-link">About</a></li>
+                    <li><a href="../index.html#services" class="nav-link active">Services</a></li>
+                    <li><a href="../index.html#gallery" class="nav-link">Gallery</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="../index.html#booking" class="btn btn-primary d-none-mobile">Book Appointment</a>
+                <button class="menu-toggle" aria-label="Toggle menu" id="menu-toggle"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="service-page-hero">
+        <div class="service-page-hero-bg">
+            <img src="images/coloring2.png" alt="Hair Coloring">
+        </div>
+        <div class="container reveal-up">
+            <span class="subtitle text-accent">Our Services</span>
+            <h1 class="section-title text-white">Hair Coloring</h1>
+            <p style="max-width: 600px; margin: 20px auto 0; font-size: 1.1rem; color: rgba(255,255,255,0.8);">Vibrant colors, gorgeous highlights, and tailored solutions to unleash your stunning new look.</p>
+        </div>
+    </section>
+
+    <section class="service-detail-section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;">
+                <div class="reveal-left">
+                    <h2 class="section-title" style="margin-bottom: 20px; font-size: 2rem;">Overview</h2>
+                    <p style="font-size: 1.1rem; color: #555; margin-bottom: 30px;">
+                        Add a touch of elegance or make a bold statement with our premium hair coloring services. We use high-quality, ammonia-free products to ensure your hair not only looks beautiful but remains healthy and nourished. Our coloring experts offer personalized consultations to craft the perfect shade for your skin tone and personality.
+                    </p>
+                    
+                    <h3 style="margin-bottom: 20px; font-size: 1.5rem;">Benefits of this Service</h3>
+                    <div class="service-benefits">
+                        <ul>
+                            <li>Expert application using high-end, damage-free coloring products</li>
+                            <li>Personalized shade matching based on your skin tone</li>
+                            <li>Adds dimension, shine, and depth to your hair</li>
+                            <li>Long-lasting color with proper aftercare guidance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="reveal-right">
+                    <div class="pricing-box">
+                        <h3 style="font-size: 1.5rem; text-align: center; margin-bottom: 10px;">Pricing & Variants</h3>
+                        <p style="text-align: center; color: #666; margin-bottom: 20px;">Find your custom color look</p>
+                        <div class="price-list">
+                            <div class="price-item">
+                                <h4>Global Hair Color</h4>
+                                <span>₹1,500+</span>
+                            </div>
+                            <div class="price-item">
+                                <h4>Root Touch Up</h4>
+                                <span>₹800+</span>
+                            </div>
+                            <div class="price-item">
+                                <h4>Highlights/Balayage</h4>
+                                <span>₹2,500+</span>
+                            </div>
+                            <div class="price-item">
+                                <h4>Creative Color Streaks</h4>
+                                <span>₹500/streak</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div style="margin-top: 40px; text-align: center;">
+                        <p style="margin-bottom: 20px; font-weight: 500;">Ready for a color change?</p>
+                        <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                            <a href="https://wa.me/919885077796?text=Hello%20Magnet%20Salon%2C%20I%20would%20like%20to%20book%20a%20Hair%20Coloring%20appointment." target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> Book via WhatsApp</a>
+                            <a href="tel:+919885077796" class="btn btn-primary"><i class="fas fa-phone-alt"></i> Call Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gallery -->
+            <div style="margin-top: 80px;" class="reveal-up">
+                <h2 class="section-title text-center" style="font-size: 2rem;">Service Gallery</h2>
+                <div class="service-gallery gallery-grid" style="margin-top:50px;">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&q=80&w=800" alt="Hair coloring station">
+                        <div class="gallery-overlay"><span>Professional coloring</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/coloring2.png" alt="Hair coloring treatment" loading="lazy">
+                        <div class="gallery-overlay"><span>Hair coloring treatment</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" style="background-color: var(--primary); padding-top: 60px; color: var(--white);">
+        <div class="container text-center" style="padding-bottom: 30px;">
+            <p>&copy; 2026 Magnet Salon – All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919885077796?text=Hello%20Magnet%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment." class="floating-whatsapp" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="../script.js"></script>
+</body>
+</html>
